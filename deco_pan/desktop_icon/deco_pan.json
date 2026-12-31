@@ -1,0 +1,19 @@
+{
+ "app": "deco_pan",
+ "creation": "2026-12-31 14:59:41.193547",
+ "docstatus": 0,
+ "doctype": "Desktop Icon",
+ "hidden": 0,
+ "icon_type": "App",
+ "idx": 20,
+ "label": "Deco Pan",
+ "link": "/desk/deco-pan/cash-invoice",
+ "link_type": "External",
+ "logo_url": "/assets/deco_pan/images/desk-logo.svg",
+ "modified": "2026-12-31 14:59:41.193547",
+ "modified_by": "Administrator",
+ "name": "Deco Pan",
+ "owner": "Administrator",
+ "roles": [],
+ "standard": 1
+}

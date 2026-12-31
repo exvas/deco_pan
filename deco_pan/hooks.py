@@ -4,6 +4,15 @@ app_publisher = "sammish"
 app_description = "decopan"
 app_email = "sammish.thundiyil@gmail.com"
 app_license = "mit"
+
+add_to_apps_screen = [
+	{
+		"name": "deco_pan",
+		"logo": "/assets/deco_pan/images/desk-logo.svg",
+		"title": "Deco Pan",
+		"route": "/desk/deco-pan/cash-invoice",
+	}
+]
 # required_apps = []
 
 # Includes in <head>
